@@ -1,0 +1,36 @@
+# Java-Entwicklungserfahrungskurs (Abendkurs)
+
+| Bereich | Inhalt |
+|---|---|
+| Standard-Lernzeit | 240 Stunden (2,5 Stunden × 96 Sitzungen) |
+| Kursdauer | 2 Monate |
+| Kursübersicht | Für Personen mit wenig Erfahrung im Software Engineering oder mit Auffrischungsbedarf. Der Kurs vermittelt praxisnahe Systementwicklung und zielt auf die Ausbildung unmittelbar einsetzbarer Fachkräfte. Anhand einer Java-basierten Groupware-Anwendung werden praktische Fähigkeiten in Tests, Funktionsänderungen und Neuentwicklung erworben. Der Unterricht erfolgt als interaktive Online-Veranstaltung; eingesetzt werden Projektmanagement- und Chat-Tools aus der Entwicklungspraxis. |
+| Vorkenntnisse | Erfahrung im Software Engineering |
+| Lernziele / erworbene Kompetenzen | Entwicklung von Anwendungssystemen mit Java sowie Implementierung von Webanwendungen. Nutzung von Prozessmanagement- und Chat-Tools, wie sie in der Praxis eingesetzt werden. |
+| Unterrichtsmethode | Interaktiver Online-Unterricht; Bearbeitung von Aufgaben auf Basis von Arbeitsanweisungen und Reviews; Aufzeichnung jeder Sitzung für abwesende Teilnehmende. |
+
+## Unit- und Integrationstests
+
+**Standard-Lernzeit:** 120 Stunden
+
+- Überblick über Unit- und Integrationstests
+- Erstellung von Testfällen für White-Box- und Black-Box-Tests sowie von Arbeitsanweisungen
+- Festlegung von Testperspektiven und Durchführung von Reviews
+- Durchführung von Tests, Erstellung von Nachweisen und Reviews
+- Verwaltung und Behebung von Fehlern
+- Durchführung eines Fehler-Workflows mithilfe eines Management-Tools
+
+## Funktionsänderungen und Entwicklung neuer Funktionen
+
+**Standard-Lernzeit:** 120 Stunden
+
+- Durchführung von Anforderungsdefinition bis zum Entwurf der Benutzeroberfläche
+- Erstellung von Grobentwurf und Datenbankentwurf auf Grundlage funktionaler Anforderungen
+- Modul-, Paket- und Klassenentwurf
+- Durchführung von Design-Reviews
+- Implementierung in einer Programmiersprache und Quellcodeverwaltung mit Versionskontrolle
+- Erstellung und fortlaufende Ausführung von Testfällen mit Unit-Tests
+- Durchführung von Code-Reviews
+- Durchführung von Unit- und Integrationstests für neue Funktionen
+- Durchführung von Regressionstests nach dem Hinzufügen neuer Funktionen
+- Terminplanung mithilfe eines Management-Tools
